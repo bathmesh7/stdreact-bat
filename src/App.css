@@ -1,0 +1,71 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+nav {
+  background-color: black;
+  color: white;
+  padding: 20px;
+  display: flex;
+  justify-content: space-between;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin: 15px;
+}
+
+section {
+  text-align: center;
+  padding: 30px;
+}
+
+.student-container {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  padding: 30px;
+}
+
+.card {
+  width: 280px;
+  padding: 15px;
+  text-align: center;
+  border: 1px solid gray;
+  border-radius: 10px;
+}
+
+.card img {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.card h2, .card p {
+  margin: 10px;
+}
+
+button {
+  background-color: black;
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  cursor: pointer;
+}
+
+footer {
+  background-color: black;
+  color: white;
+  text-align: center;
+  padding: 25px;
+  margin-top: 30px;
+}
+
+footer p {
+  margin: 8px;
+}
